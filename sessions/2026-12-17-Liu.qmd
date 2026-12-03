@@ -14,8 +14,8 @@ categories: [mhealth]  # add keywords, e.g. [remote-sensing, GeoAI]
 session:
   number: "02"
   time: "11:00–12:15"
-  facilitator: "Zakarias"
-  note-taker: "Carlos"
+  facilitator: "Zakaria Karkouri"
+  note-taker: "Carlos Granell"
 
 paper:
   authors: "Liu, X., Deliu, N., Chakraborty, B."

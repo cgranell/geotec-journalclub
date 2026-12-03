@@ -45,7 +45,7 @@ format:
 | **Facilitator** | {{< meta session.facilitator >}} |
 | **Note-taker** | {{< meta session.note-taker >}} |
 
-**Attendees:** *Alejandro, Celia, Saadoon, Marc, Javier, Zakarias, Carlos* (*n* = 7)
+**Attendees:** *Alejandro, Celia, Saadoon, Marc, Javier, Zakaria, Carlos* (*n* = 7)
 
 **Apologies:** *Leo, Sergi*
 
